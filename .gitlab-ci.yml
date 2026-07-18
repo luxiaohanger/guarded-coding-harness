@@ -1,0 +1,20 @@
+stages:
+  - test
+  - package
+
+unit-test:
+  stage: test
+  image: python:3.12
+  script:
+    - python -m pip install -e .
+    - make test
+
+docker-build:
+  stage: package
+  image: docker:27
+  services:
+    - docker:27-dind
+  script:
+    - docker build -t guarded-coding-harness:ci .
+  rules:
+    - if: $CI_COMMIT_BRANCH

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env
+.agent-memory/
+.approval-queue/
+htmlcov/
+.coverage
+examples/demo_workspace/answer.txt
