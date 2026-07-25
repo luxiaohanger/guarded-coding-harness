@@ -8,6 +8,15 @@ Guarded Coding Harness is a small coding-agent harness built for the AI4SE final
 python3 -m pip install -e .
 ```
 
+## Release
+
+Submission release:
+
+- GitHub Releases: `https://github.com/luxiaohanger/guarded-coding-harness/releases/tag/v0.1.0`
+- Source archive: `https://github.com/luxiaohanger/guarded-coding-harness/archive/refs/tags/v0.1.0.zip`
+
+This project uses the simple CLI-first delivery option for the AI4SE Agent Harness assignment. The WebUI remains available locally for inspection, but the required hosted delivery artifact is the `v0.1.0` release.
+
 ## Run Tests
 
 ```bash
